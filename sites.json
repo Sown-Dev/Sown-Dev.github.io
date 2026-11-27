@@ -2,7 +2,8 @@
     {
         "path":  "hub",
         "name":  "Development hub",
-        "description":  "A shared clipboard for anyone, and my tools (log in for the rest)"
+        "description":  "A shared clipboard for anyone, and my tools (log in for the rest)",
+        "hidden":  true
     },
     {
         "path":  "mishtools",
